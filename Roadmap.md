@@ -12,7 +12,7 @@ Order is approximate.
 - Build a package repo with everything built against /usr, /System, and other desired paths
 - Implement missing APIs such as LaunchServices and new frameworks to integrate with FreeBSD services like DBus
 - Create a familiar-looking Desktop with top menu bar, Dock, Filer with support for .app bundles and LaunchServices -- _goal for release 0.3.0_
-- Patch plasmashell to add a "system" menu and fake an "application" menu for non-Cocoa apps
+- Write a plasmoid for the "system" menu
 - Package applications into .app bundles: VSCode, Firefox, Terminal, Calendar, Mail, System Preferences, TextEdit, etc. Some of these must be written.
 - Implement .dmg support for app distribution
 - Configure apps to store data in ~/Library instead of ~/.config and ~/.local/share
